@@ -177,7 +177,7 @@ local function createToggle(labelText, y, key, note)
     local toggle = makeButton(row, "OFF", UDim2.new(1, -76, 0.5, -14), UDim2.fromOffset(64, 28))
     toggle.BackgroundColor3 = Color3.fromRGB(65, 42, 48)
 
-    toggle.MouseButton1Click:Connect(function()
+    toggle.Activated:Connect(function()
         running[key] = not running[key]
         toggle.Text = running[key] and "ON" or "OFF"
         toggle.BackgroundColor3 = running[key] and Color3.fromRGB(25, 115, 75) or Color3.fromRGB(65, 42, 48)
